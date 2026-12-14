@@ -1,6 +1,6 @@
 cask "gsp" do
-  version "0.21.2"
-  sha256 "bfb60e7d37ba5cce1ba6bcdfa668dc64c3b5c6e925c9a2ad4c47ecad196522f9"
+  version "0.22.0"
+  sha256 "669142e4b12706a78747dffeb0e66491e42d19f5747e8ddea476fd874f91cc5d"
 
   url "https://github.com/gitosphere/gsp/releases/download/#{version}/gsp-#{version}-macos-arm64.dmg"
   name "Gitosphere CLI"
@@ -12,8 +12,8 @@ cask "gsp" do
 
   binary "bin/gsp"
   bash_completion "completions/gsp.bash"
-  fish_completion "completions/gsp.fish"
   zsh_completion "completions/_gsp"
+  fish_completion "completions/gsp.fish"
   artifact "skills/gsp", target: "#{HOMEBREW_PREFIX}/share/gsp/skills/gsp"
   artifact "docs", target: "#{HOMEBREW_PREFIX}/share/gsp/docs"
 
