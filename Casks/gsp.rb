@@ -1,6 +1,6 @@
 cask "gsp" do
-  version "0.22.0"
-  sha256 "669142e4b12706a78747dffeb0e66491e42d19f5747e8ddea476fd874f91cc5d"
+  version "0.23.0"
+  sha256 "f1251b43ad24182e241e291c85c3b7e7424ce934431c13fff5291ae4cca47b14"
 
   url "https://github.com/gitosphere/gsp/releases/download/#{version}/gsp-#{version}-macos-arm64.dmg"
   name "Gitosphere CLI"
